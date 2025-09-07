@@ -1,0 +1,10 @@
+body {
+  background-color: #000004;
+  color: #fff;
+  font-family: "Ubuntu", sans-serif;
+  background: url(assests/home-img.jpg);
+  background-position: center;
+  background-size: cover;
+ backdrop-filter: blur(15px);
+  background-repeat: no-repeat;
+}
